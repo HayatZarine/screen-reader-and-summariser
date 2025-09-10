@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Simple Screen Reader",
+  "version": "1.0",
+  "description": "Reads selected text aloud using Chrome's TTS.",
+  "permissions": ["tts", "scripting", "activeTab"],
+  "host_permissions": ["https://api-inference.huggingface.co/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "speaker.png"
+  }
+}
